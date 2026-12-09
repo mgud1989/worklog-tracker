@@ -49,7 +49,7 @@ El loader busca `.env` en este orden: `DOTENV_PATH` > junto a `MCP_CONFIG_PATH` 
 ```json
 {
   "timezone": "America/Argentina/Buenos_Aires",
-  "defaultIssueKey": "INFRAV2-543",
+  "defaultIssueKey": "PROJ-123",
   "defaultWorkAttributes": "Desarrollo e Implementacion",
   "inactivityThresholdMinutes": 10,
   "logRetentionMonths": 3,

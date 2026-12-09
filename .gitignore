@@ -7,3 +7,4 @@ mcp.config.json
 !.logs/.gitkeep
 toggl-mcp-project-spec.md
 .claude/
+.atl/
